@@ -43,4 +43,4 @@ my favourite project runs a **pyspark pipeline over hdfs** to flag suspicious ex
 
 <br>
 
-<p align="center"><sub>currently looking for ml / data internships · <a href="https://www.linkedin.com/in/nandana-pramod2309">say hi on linkedin</a></sub></p>
+<p align="center"> <a href="https://www.linkedin.com/in/nandana-pramod2309">linkedin</a></sub></p>
