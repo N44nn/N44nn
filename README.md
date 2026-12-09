@@ -16,8 +16,6 @@ i'm a **third-year ai & data science student** at rajalakshmi engineering colleg
 
 my favourite project runs a **pyspark pipeline over hdfs** to flag suspicious exam results. its test harness caught **120 of 120 planted cases at 97% precision**, and writing those tests is how i found (and fixed) a bug that let copied answers slip through.
 
-📍 chennai, india &nbsp;·&nbsp; 🗣️ english, hindi, malayalam, tamil &nbsp;·&nbsp; 🎓 b.tech ai & ds, 2028
-
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-experience-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/h-experience-light.svg"><img alt="02 experience: where the work went" src="assets/h-experience-dark.svg" width="100%"></picture>
